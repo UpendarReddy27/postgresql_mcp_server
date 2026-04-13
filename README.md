@@ -99,9 +99,6 @@ If you rely on a virtual environment, set `command` to the venv’s `python` exe
 | `truncate_table` | `TRUNCATE TABLE` |
 | `rename_table` | `ALTER TABLE ... RENAME TO` |
 
-## Security note
-
-Table names, column names, and query fragments are interpolated into SQL strings. This is convenient but **not safe against untrusted input** (SQL injection risk). Use a dedicated database user with **least privilege**, and only connect to data you trust the AI to touch.
 
 ## Dependencies
 
